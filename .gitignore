@@ -1,0 +1,7 @@
+build/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+reports/*-hw-*.md
+reports/validation-rehearsal.md
